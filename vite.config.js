@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/weather-app/',
+  base: '/weathers-app/',
   server: {
     port: 3000,
     open: true
