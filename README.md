@@ -2,99 +2,78 @@
 
 A modern React weather application built with Vite that displays current weather information using the OpenWeather API.
 
-## Features
+## ✨ Features
 
 - 🔍 Search weather by city name
-- 🌡️ Display current temperature and "feels like" temperature
+- 🌡️ Display current temperature and "feels like" temperature  
 - 💧 Show humidity, pressure, wind speed, and visibility
 - 🎨 Beautiful gradient UI with responsive design
 - ⚡ Fast performance with Vite
 - 🔄 Real-time weather updates
+- 📱 Mobile-friendly interface
 
-## Technologies
+## 🚀 Live Demo
 
-- **React 18**: UI library
-- **Vite**: Build tool and dev server
-- **Axios**: HTTP client for API requests
-- **OpenWeather API**: Weather data provider
+Visit your weather app at: **https://dilshankavishkasampath00.github.io/weathers-app/**
 
-## Installation
+## 🛠️ Technologies
 
-### Prerequisites
+- **React 18**: Modern UI library
+- **Vite**: Ultra-fast build tool
+- **Axios**: HTTP requests
+- **OpenWeather API**: Real-time weather data
 
-- Node.js (v16 or higher)
-- npm or yarn
-
-### Setup Steps
-
-1. Clone or navigate to the project directory:
-   ```bash
-   cd weather-app
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
-
-4. Open your browser and navigate to `http://localhost:3000`
-
-## Configuration
-
-The API key is already configured in `src/App.jsx`:
-```javascript
-const API_KEY = 'b54533c0fd7eef52a1fee9995d885bdd'
-```
-
-## Usage
-
-1. Enter a city name in the search box
-2. Click the "Search" button or press Enter
-3. View the current weather information for that city
-
-## Build
-
-To create a production build:
+## 📦 Installation
 
 ```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
 npm run build
-```
 
-The build output will be in the `dist` directory.
-
-## Preview
-
-To preview the production build locally:
-
-```bash
+# Preview production build
 npm run preview
 ```
 
-## Project Structure
+## 🌍 Usage
+
+1. Enter any city name in the search box
+2. Press Enter or click Search
+3. View real-time weather information including:
+   - Current temperature
+   - Weather conditions
+   - Humidity and pressure
+   - Wind speed
+   - Visibility
+   - Weather icons
+
+## 🔧 Configuration
+
+The app uses the OpenWeather API. Your API key is configured in `src/App.jsx`.
+
+## 📁 Project Structure
 
 ```
-weather-app/
+weathers-app/
 ├── src/
-│   ├── App.jsx          # Main weather component
+│   ├── App.jsx          # Main component
 │   ├── App.css          # App styles
 │   ├── main.jsx         # React entry point
 │   └── index.css        # Global styles
+├── .github/workflows/   # GitHub Actions
 ├── index.html           # HTML template
-├── vite.config.js       # Vite configuration
-└── package.json         # Project dependencies
+├── vite.config.js       # Vite config
+└── package.json         # Dependencies
 ```
 
-## API Reference
+## 🚀 Deployment
 
-This app uses the OpenWeather API's Current Weather Data endpoint:
-- **Endpoint**: `https://api.openweathermap.org/data/2.5/weather`
-- **Documentation**: https://openweathermap.org/current
+This app is automatically deployed to GitHub Pages via GitHub Actions on every push to the `main` branch.
 
-## License
+## 📝 License
 
-This project is open source and available under the MIT License.
+Open source - feel free to use and modify!
